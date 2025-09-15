@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecosnoopy - Preparados para cualquier emergencia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'eco-olive': '#688A28',
+                        'eco-dark': '#162F1B',
+                        'eco-medium': '#326C25',
+                        'eco-vibrant': '#48863B',
+                        'eco-beige': '#C1CDA8',
+                        'eco-black': '#0B170B',
+                        'eco-light': '#EEE4C0',
+                        'eco-forest': '#2F5D1E',
+                        'eco-bright': '#578729',
+                        'eco-gray': '#3D5039'
+                    },
+                    fontFamily: {
+                        'montserrat': ['Montserrat', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .gradient-hero {
+            background: linear-gradient(135deg, #326C25 0%, #688A28 100%);
+        }
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+        .hover-scale {
+            transition: transform 0.3s ease;
+        }
+        .hover-scale:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="smooth-scroll bg-white text-eco-black">
+    <!-- Header -->
+    <header class="fixed w-full top-0 z-50 bg-eco-dark shadow-lg">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 bg-eco-olive rounded-full flex items-center justify-center">
+                    <span class="text-white font-bold text-lg">E</span>
+                </div>
+                <span class="text-eco-light font-bold text-xl">Ecosnoopy</span>
+            </div>
+            
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#inicio" class="text-eco-light hover:text-eco-olive transition-colors">Inicio</a>
+                <a href="#proyecto" class="text-eco-light hover:text-eco-olive transition-colors">Proyecto</a>
+                <a href="#recursos" class="text-eco-light hover:text-eco-olive transition-colors">Recursos</a>
+                <a href="#noticias" class="text-eco-light hover:text-eco-olive transition-colors">Noticias</a>
+                <a href="#contacto" class="text-eco-light hover:text-eco-olive transition-colors">Contacto</a>
+            </div>
+            
+            <button class="bg-eco-vibrant hover:bg-eco-bright text-white px-6 py-2 rounded-lg font-medium transition-colors">
+                Accede a los talleres
+            </button>
+            
+            <!-- Mobile menu button -->
+            <button class="md:hidden text-eco-light" onclick="toggleMobileMenu()">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </nav>
+        
+        <!-- Mobile menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-eco-dark border-t border-eco-gray">
+            <div class="px-6 py-4 space-y-4">
+                <a href="#inicio" class="block text-eco-light hover:text-eco-olive">Inicio</a>
+                <a href="#proyecto" class="block text-eco-light hover:text-eco-olive">Proyecto</a>
+                <a href="#recursos" class="block text-eco-light hover:text-eco-olive">Recursos</a>
+                <a href="#noticias" class="block text-eco-light hover:text-eco-olive">Noticias</a>
+                <a href="#contacto" class="block text-eco-light hover:text-eco-olive">Contacto</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="gradient-hero min-h-screen flex items-center pt-20">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-5xl md:text-6xl font-bold text-white mb-6 leading-tight">
+                Preparados para cualquier emergencia
+            </h1>
+            <p class="text-xl md:text-2xl text-eco-light mb-8 max-w-3xl mx-auto leading-relaxed">
+                Un espacio digital para educar y sensibilizar a nuestra comunidad en Ecuador
+            </p>
+            <button onclick="scrollToSection('recursos')" class="bg-eco-forest hover:bg-eco-bright text-white px-8 py-4 rounded-lg text-lg font-medium transition-all hover-scale">
+                Ver Talleres Virtuales
+            </button>
+        </div>
+    </section>
+
+    <!-- Sobre el Proyecto -->
+    <section id="proyecto" class="py-20 bg-eco-light">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="mb-8">
+                    <div class="w-20 h-20 bg-eco-vibrant rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                        </svg>
+                    </div>
+                </div>
+                <h2 class="text-4xl font-bold text-eco-vibrant mb-8">Sobre el Proyecto</h2>
+                <p class="text-lg text-eco-black leading-relaxed">
+                    Ecosnoopy impulsa un proyecto de acción humanitaria creado por estudiantes de bachillerato de Crear Online. 
+                    Nuestro objetivo es informar y preparar a la comunidad frente a desastres naturales y crisis humanitarias 
+                    en Ecuador, usando herramientas digitales interactivas.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recursos Educativos -->
+    <section id="recursos" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-eco-vibrant text-center mb-16">Recursos Educativos</h2>
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Videos -->
+                <div class="bg-eco-beige rounded-xl p-8 text-center hover-scale border-2 border-eco-gray">
+                    <div class="w-16 h-16 bg-eco-medium rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl">📹</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-eco-medium mb-4">Videos</h3>
+                    <p class="text-eco-black mb-6">Talleres virtuales interactivos para aprender sobre prevención y respuesta ante emergencias.</p>
+                    <button onclick="openEducaplay()" class="bg-eco-olive hover:bg-eco-bright text-white px-6 py-3 rounded-lg font-medium transition-colors">
+                        Ver Talleres
+                    </button>
+                </div>
+
+                <!-- Infografías -->
+                <div class="bg-eco-beige rounded-xl p-8 text-center hover-scale border-2 border-eco-gray">
+                    <div class="w-16 h-16 bg-eco-medium rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl">📊</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-eco-medium mb-4">Infografías</h3>
+                    <p class="text-eco-black mb-6">Consejos prácticos y guías visuales descargables para situaciones de emergencia.</p>
+                    <button onclick="downloadInfographics()" class="bg-eco-olive hover:bg-eco-bright text-white px-6 py-3 rounded-lg font-medium transition-colors">
+                        Descargar
+                    </button>
+                </div>
+
+                <!-- Cuestionarios -->
+                <div class="bg-eco-beige rounded-xl p-8 text-center hover-scale border-2 border-eco-gray">
+                    <div class="w-16 h-16 bg-eco-medium rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl">📝</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-eco-medium mb-4">Cuestionarios</h3>
+                    <p class="text-eco-black mb-6">Evaluaciones interactivas para poner a prueba tus conocimientos sobre emergencias.</p>
+                    <button onclick="startQuiz()" class="bg-eco-olive hover:bg-eco-bright text-white px-6 py-3 rounded-lg font-medium transition-colors">
+                        Participar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Noticias y Alertas -->
+    <section id="noticias" class="py-20 bg-eco-light">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-eco-vibrant text-center mb-16">Noticias y Alertas</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-8 mb-12">
+                    <div class="bg-white rounded-xl p-6 shadow-lg">
+                        <h3 class="text-xl font-semibold text-eco-vibrant mb-4">Últimas Emergencias</h3>
+                        <div id="latest-news-container" class="space-y-3">
+                            <!-- El contenido de las noticias se cargará aquí dinámicamente -->
+                            <p class="text-eco-gray animate-pulse">Cargando noticias de emergencia...</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-xl p-6 shadow-lg">
+                        <h3 class="text-xl font-semibold text-eco-vibrant mb-4">Enlaces Oficiales</h3>
+                        <p class="text-eco-black mb-4">Accede a información oficial de organismos de emergencia.</p>
+                        <div class="space-y-3">
+                            <a href="https://www.igepn.edu.ec/portal/eventos/informes-ultimos-sismos.html" target="_blank" rel="noopener noreferrer" class="block text-eco-bright hover:text-eco-olive font-medium">
+                                📍 Instituto Geofísico
+                                <p class="text-sm text-gray-600 font-normal">Informes sobre sismos y volcanes en Ecuador.</p>
+                            </a>
+                            <a href="https://cruzroja.org.ec/" target="_blank" rel="noopener noreferrer" class="block text-eco-bright hover:text-eco-olive font-medium">
+                                🏥 Cruz Roja Ecuador
+                                <p class="text-sm text-gray-600 font-normal">Acción humanitaria, primeros auxilios y salud.</p>
+                            </a>
+                            <a href="https://www.ecu911.gob.ec/" target="_blank" rel="noopener noreferrer" class="block text-eco-bright hover:text-eco-olive font-medium">
+                                🚨 ECU 911
+                                <p class="text-sm text-gray-600 font-normal">Servicio de emergencias integrado a nivel nacional.</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-20 bg-eco-beige">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-eco-vibrant text-center mb-16">Contacto</h2>
+            <div class="max-w-2xl mx-auto">
+                <form onsubmit="submitForm(event)" class="space-y-6">
+                    <div>
+                        <label class="block text-eco-black font-medium mb-2">Nombre</label>
+                        <input type="text" required class="w-full px-4 py-3 rounded-lg border-2 border-eco-gray focus:border-eco-olive focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-eco-black font-medium mb-2">Correo Electrónico</label>
+                        <input type="email" required class="w-full px-4 py-3 rounded-lg border-2 border-eco-gray focus:border-eco-olive focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-eco-black font-medium mb-2">Mensaje</label>
+                        <textarea rows="5" required class="w-full px-4 py-3 rounded-lg border-2 border-eco-gray focus:border-eco-olive focus:outline-none resize-none"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-eco-olive hover:bg-eco-bright text-white py-4 rounded-lg font-medium text-lg transition-colors">
+                        Enviar Mensaje
+                    </button>
+                </form>
+
+                <div class="mt-12 text-center">
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-eco-dark py-12">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex items-center justify-center space-x-2 mb-6">
+                <div class="w-8 h-8 bg-eco-olive rounded-full flex items-center justify-center">
+                    <span class="text-white font-bold">E</span>
+                </div>
+                <span class="text-eco-light font-bold text-lg">Ecosnoopy</span>
+            </div>
+            <p class="text-eco-light mb-4">Proyecto de Acción Humanitaria – Ecosnoopy</p>
+            <p class="text-eco-bright text-lg font-medium mb-6">"Informar es prevenir, prevenir es salvar"</p>
+            <p class="text-eco-light text-sm mt-8">© 2025 Ecosnoopy. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Message Box Modal -->
+    <div id="messageModal" class="fixed inset-0 bg-eco-black bg-opacity-70 flex items-center justify-center z-50 hidden">
+        <div class="bg-white rounded-xl p-8 shadow-2xl max-w-sm mx-4">
+            <h3 id="modalTitle" class="text-2xl font-semibold text-eco-vibrant mb-4"></h3>
+            <p id="modalMessage" class="text-eco-black mb-6"></p>
+            <button onclick="closeMessageBox()" class="w-full bg-eco-olive hover:bg-eco-bright text-white py-3 rounded-lg font-medium transition-colors">
+                Cerrar
+            </button>
+        </div>
+    </div>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        function showMessageBox(title, message) {
+            document.getElementById('modalTitle').innerText = title;
+            document.getElementById('modalMessage').innerText = message;
+            document.getElementById('messageModal').classList.remove('hidden');
+        }
+
+        function closeMessageBox() {
+            document.getElementById('messageModal').classList.add('hidden');
+        }
+
+        function openEducaplay() {
+            window.location.href = 'https://drive.google.com/drive/folders/1YCZsMsWpotwC_UVDgB4FU07CFgUuJ3mt?usp=sharing';
+        }
+
+        function downloadInfographics() {
+            window.location.href = 'https://drive.google.com/drive/folders/1NE9fYlfAaDOgIXWSXXxlPZDaNQqXdlP5?usp=sharing';
+        }
+
+        function startQuiz() {
+            showMessageBox('Cuestionario Interactivo', 'Iniciando cuestionario interactivo...');
+        }
+
+        function submitForm(event) {
+            event.preventDefault();
+            showMessageBox('Mensaje Enviado', '¡Gracias por tu mensaje! Te contactaremos pronto.');
+            event.target.reset();
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('#mobileMenu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobileMenu').classList.add('hidden');
+            });
+        });
+
+        // Función para cargar noticias de emergencia de forma dinámica
+        async function fetchLatestNews() {
+            const container = document.getElementById('latest-news-container');
+            container.innerHTML = `<p class="text-eco-gray animate-pulse">Cargando noticias de emergencia...</p>`;
+
+            // Este fetch es un PLACEHOLDER. En una aplicación real,
+            // se haría una llamada a una API real para obtener las noticias.
+            // Para este ejemplo, simulamos la respuesta de una API.
+            try {
+                const response = await new Promise(resolve => setTimeout(() => {
+                    resolve({
+                        ok: true,
+                        json: () => Promise.resolve([
+                            { title: 'Nueva alerta de deslizamientos en la provincia de Chimborazo', time: 'hace 30 minutos' },
+                            { title: 'Se declara alerta naranja por lluvias en la región costa', time: 'hace 5 horas' },
+                            { title: 'Cierre de vías por labores de mitigación de incendios forestales', time: 'hace 1 día' }
+                        ])
+                    });
+                }, 1500)); // Simula un retraso de 1.5 segundos
+
+                if (!response.ok) {
+                    throw new Error('Error al obtener las noticias.');
+                }
+
+                const news = await response.json();
+                container.innerHTML = ''; // Limpiar el mensaje de carga
+
+                if (news.length === 0) {
+                    container.innerHTML = `<p class="text-eco-gray">No hay noticias de emergencias recientes.</p>`;
+                    return;
+                }
+
+                news.forEach(item => {
+                    const newsItem = document.createElement('div');
+                    newsItem.className = 'border-l-4 border-eco-olive pl-4';
+                    newsItem.innerHTML = `<p class="font-medium">${item.title}</p><p class="text-sm text-gray-600">${item.time}</p>`;
+                    container.appendChild(newsItem);
+                });
+
+            } catch (error) {
+                console.error('Failed to fetch news:', error);
+                container.innerHTML = `<p class="text-red-500">Error al cargar las noticias. Por favor, inténtelo de nuevo más tarde.</p>`;
+            }
+        }
+
+        // Llamar a la función para cargar las noticias al cargar la página
+        window.onload = fetchLatestNews;
+    </script>
+</body>
+</html>
